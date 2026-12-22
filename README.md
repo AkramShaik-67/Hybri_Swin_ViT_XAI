@@ -394,6 +394,7 @@ creator according to the dataset's stated terms:
 - Training and in-domain evaluation: https://www.kaggle.com/datasets/shaikakram67/deepfake
 - Cross-dataset evaluation: https://www.kaggle.com/datasets/manjilkarki/deepfake-and-real-images
 - Cross-dataset evaluation: https://www.kaggle.com/datasets/shivamardeshna/real-and-fake-images-dataset-for-image-forensics
+- Cross-dataset evaluation: https://www.kaggle.com/datasets/gradientvoyager/faceforensics-c23-extracted-faces-100k
 
 
 
